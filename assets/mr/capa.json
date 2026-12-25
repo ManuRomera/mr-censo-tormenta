@@ -1,0 +1,62 @@
+{
+ "titulo": {
+  "es": "El censo de la tormenta",
+  "en": "The Storm Census"
+ },
+ "sinopsis": {
+  "es": "El censo de Vardal no registra habitantes: decide quién tiene derecho a aparecer bajo la lluvia.",
+  "en": "Vardal's census doesn't register inhabitants; it decides who's allowed to appear in the rain."
+ },
+ "primera": "plaza",
+ "musica": [
+  {
+   "nombre": "Unraveling",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3",
+   "archivo": "unraveling.ogg"
+  },
+  {
+   "nombre": "Midnight Tale",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midnight%20Tale.mp3",
+   "archivo": "midnight-tale.ogg"
+  },
+  {
+   "nombre": "The Pyre",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3",
+   "archivo": "the-pyre.ogg"
+  },
+  {
+   "nombre": "bell 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo": "bell-01.ogg"
+  },
+  {
+   "nombre": "sfx100v2 thunder 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx-2",
+   "archivo": "sfx100v2-thunder-01.ogg"
+  },
+  {
+   "nombre": "This House",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/This%20House.mp3",
+   "archivo": "this-house.ogg"
+  },
+  {
+   "nombre": "Crusade",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3",
+   "archivo": "crusade.ogg"
+  }
+ ]
+}

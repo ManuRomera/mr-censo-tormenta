@@ -1,0 +1,72 @@
+{
+  "id": "mr-censo-tormenta",
+  "title": "MR- El censo de la tormenta / The Storm Census",
+  "version": "1.6.0",
+  "authors": [
+    {
+      "name": "Manuel Romera Chinchilla",
+      "url": "https://github.com/ManuRomera"
+    }
+  ],
+  "description": "<p><strong>ES ·</strong> El censo de Vardal no registra habitantes: decide quién tiene derecho a aparecer bajo la lluvia.</p><p>Aventura para cuatro personajes de nivel 11 (reglas de 2024), Una sesión larga o dos cortas. 4 escenas ilustradas, 2 planos tácticos, 8 fichas con retrato y figura, 3 ayudas, banda sonora, MR- Dirección y libro PDF. En español y en inglés.</p><p><strong>EN ·</strong> Vardal's census doesn't register inhabitants; it decides who's allowed to appear in the rain.</p><p>An adventure for four level-11 characters (2024 rules), One long session or two short ones. 4 illustrated scenes, 2 tactical maps, 8 sheets with portrait and figure, 3 handouts, a soundtrack, MR- Dirección and a PDF book. In Spanish and English.</p>",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs",
+    "scripts/mr-capa.mjs"
+  ],
+  "styles": [
+    "styles/book.css",
+    "styles/mr-capa.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.3",
+          "verified": "5.3"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "mr-direccion",
+        "type": "module",
+        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.18.3"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "party-corner-portraits-plus",
+        "type": "module",
+        "reason": "Retratos del grupo en la esquina (integración MR)",
+        "manifest": "https://github.com/ManuRomera/party-corner-portraits-plus/releases/latest/download/module.json"
+      },
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "reason": "Dados con los colores de la aventura / Dice in the adventure's colours"
+      }
+    ]
+  },
+  "license": "https://github.com/ManuRomera/mr-censo-tormenta/blob/main/LICENSE.md",
+  "readme": "https://github.com/ManuRomera/mr-censo-tormenta#readme",
+  "media": [
+    {
+      "type": "cover",
+      "url": "assets/cover.webp"
+    }
+  ],
+  "url": "https://github.com/ManuRomera/mr-censo-tormenta",
+  "manifest": "https://github.com/ManuRomera/mr-censo-tormenta/releases/latest/download/module.json",
+  "download": "https://github.com/ManuRomera/mr-censo-tormenta/releases/download/v1.6.0/mr-censo-tormenta.zip",
+  "changelog": "https://github.com/ManuRomera/mr-censo-tormenta/blob/main/CHANGELOG.md"
+}
